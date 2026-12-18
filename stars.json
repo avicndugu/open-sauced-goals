@@ -13,7 +13,7 @@
   },
   {
     "full_name": "CloudCannon/astro-component-starter",
-    "stargazers_count": 65,
+    "stargazers_count": 63,
     "open_issues_count": 4,
     "forks_count": 32
   },
@@ -21,11 +21,11 @@
     "full_name": "StartBootstrap/startbootstrap-clean-blog-jekyll",
     "stargazers_count": 2126,
     "open_issues_count": 61,
-    "forks_count": 2714
+    "forks_count": 2713
   },
   {
     "full_name": "dillonzq/LoveIt",
-    "stargazers_count": 3872,
+    "stargazers_count": 3871,
     "open_issues_count": 7,
     "forks_count": 1161
   },
@@ -75,7 +75,7 @@
     "full_name": "11ty/eleventy-base-blog",
     "stargazers_count": 1548,
     "open_issues_count": 17,
-    "forks_count": 712
+    "forks_count": 711
   },
   {
     "full_name": "broeker/spacebook",
@@ -85,14 +85,14 @@
   },
   {
     "full_name": "maxwellito/vivus",
-    "stargazers_count": 15509,
+    "stargazers_count": 15512,
     "open_issues_count": 22,
-    "forks_count": 1128
+    "forks_count": 1129
   },
   {
     "full_name": "DavidAnson/markdownlint",
-    "stargazers_count": 6475,
-    "open_issues_count": 81,
+    "stargazers_count": 6478,
+    "open_issues_count": 82,
     "forks_count": 941
   },
   {
@@ -115,9 +115,9 @@
   },
   {
     "full_name": "picocss/pico",
-    "stargazers_count": 16786,
+    "stargazers_count": 16789,
     "open_issues_count": 124,
-    "forks_count": 517
+    "forks_count": 515
   },
   {
     "full_name": "divinerites/plausible-hugo",
@@ -135,7 +135,7 @@
     "full_name": "sterlingwes/decap-proxy",
     "stargazers_count": 121,
     "open_issues_count": 2,
-    "forks_count": 149
+    "forks_count": 151
   },
   {
     "full_name": "Momentum-Free/astro-template-for-hono-workers-assets",
@@ -163,9 +163,9 @@
   },
   {
     "full_name": "localstack/localstack",
-    "stargazers_count": 65082,
+    "stargazers_count": 65080,
     "open_issues_count": 0,
-    "forks_count": 4835
+    "forks_count": 4833
   },
   {
     "full_name": "vormwald/jekyll-tailwindcss",
@@ -175,7 +175,7 @@
   },
   {
     "full_name": "russellsamora/scrollama",
-    "stargazers_count": 6018,
+    "stargazers_count": 6019,
     "open_issues_count": 11,
     "forks_count": 296
   }
