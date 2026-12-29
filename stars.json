@@ -19,15 +19,15 @@
   },
   {
     "full_name": "StartBootstrap/startbootstrap-clean-blog-jekyll",
-    "stargazers_count": 2126,
+    "stargazers_count": 2125,
     "open_issues_count": 61,
-    "forks_count": 2711
+    "forks_count": 2707
   },
   {
     "full_name": "dillonzq/LoveIt",
-    "stargazers_count": 3868,
-    "open_issues_count": 4,
-    "forks_count": 1160
+    "stargazers_count": 3867,
+    "open_issues_count": 2,
+    "forks_count": 1158
   },
   {
     "full_name": "modernweb-dev/rocket",
@@ -39,7 +39,7 @@
     "full_name": "corex-ui/corex-ui",
     "stargazers_count": 18,
     "open_issues_count": 1,
-    "forks_count": 0
+    "forks_count": 1
   },
   {
     "full_name": "CloudCannon/venture-eleventy-template",
@@ -75,7 +75,7 @@
     "full_name": "11ty/eleventy-base-blog",
     "stargazers_count": 1549,
     "open_issues_count": 18,
-    "forks_count": 709
+    "forks_count": 710
   },
   {
     "full_name": "broeker/spacebook",
@@ -85,14 +85,14 @@
   },
   {
     "full_name": "maxwellito/vivus",
-    "stargazers_count": 15509,
+    "stargazers_count": 15511,
     "open_issues_count": 22,
-    "forks_count": 1131
+    "forks_count": 1130
   },
   {
     "full_name": "DavidAnson/markdownlint",
-    "stargazers_count": 6484,
-    "open_issues_count": 84,
+    "stargazers_count": 6487,
+    "open_issues_count": 83,
     "forks_count": 940
   },
   {
@@ -105,7 +105,7 @@
     "full_name": "CodeStitchOfficial/Intermediate-Website-Kit-SASS",
     "stargazers_count": 1034,
     "open_issues_count": 1,
-    "forks_count": 289
+    "forks_count": 287
   },
   {
     "full_name": "avicndugu/open-sauced-goals",
@@ -115,19 +115,19 @@
   },
   {
     "full_name": "picocss/pico",
-    "stargazers_count": 16785,
+    "stargazers_count": 16784,
     "open_issues_count": 124,
-    "forks_count": 515
+    "forks_count": 518
   },
   {
     "full_name": "divinerites/plausible-hugo",
     "stargazers_count": 139,
     "open_issues_count": 0,
-    "forks_count": 13
+    "forks_count": 12
   },
   {
     "full_name": "creativetimofficial/astro-ecommerce",
-    "stargazers_count": 502,
+    "stargazers_count": 503,
     "open_issues_count": 4,
     "forks_count": 495
   },
@@ -135,7 +135,7 @@
     "full_name": "sterlingwes/decap-proxy",
     "stargazers_count": 121,
     "open_issues_count": 2,
-    "forks_count": 152
+    "forks_count": 154
   },
   {
     "full_name": "Momentum-Free/astro-template-for-hono-workers-assets",
@@ -163,9 +163,9 @@
   },
   {
     "full_name": "localstack/localstack",
-    "stargazers_count": 65076,
+    "stargazers_count": 65071,
     "open_issues_count": 0,
-    "forks_count": 4823
+    "forks_count": 4822
   },
   {
     "full_name": "vormwald/jekyll-tailwindcss",
@@ -175,8 +175,8 @@
   },
   {
     "full_name": "russellsamora/scrollama",
-    "stargazers_count": 6020,
+    "stargazers_count": 6021,
     "open_issues_count": 11,
-    "forks_count": 296
+    "forks_count": 297
   }
 ]
